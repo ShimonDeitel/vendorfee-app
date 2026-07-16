@@ -35,7 +35,6 @@ targets:
     platform: iOS
     sources:
       - path: VendorfeeTests
-      - path: Vendorfee.storekit
     dependencies:
       - target: Vendorfee
     settings:
